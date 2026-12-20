@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "punchy",
+  "version": "${version}",
+  "name": "Punchy Animation",
+  "description": "Smooth first-person and third-person punch animation with an optional Rust native core.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.punchy.PunchyClient"
+    ]
+  },
+  "mixins": [
+    "punchy.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
