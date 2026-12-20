@@ -1,0 +1,7 @@
+plugins {
+    id 'base'
+}
+
+tasks.register('buildAll') {
+    dependsOn ':fabric-bridge:build'
+}
